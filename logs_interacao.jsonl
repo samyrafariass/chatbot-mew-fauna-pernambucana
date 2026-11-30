@@ -1,22 +1,120 @@
-{"timestamp": "2026-11-26T16:13:39.378291", "pergunta": "Quais mamíferos aparecem no catálogo do CETRAS?", "latencia_segundos": 0.09, "tamanho_resposta": 279}
-{"timestamp": "2026-11-26T16:15:49.019614", "pergunta": "Qual a alimentação do tatu-bola?", "latencia_segundos": 13.693, "tamanho_resposta": 12382}
-{"timestamp": "2026-11-26T16:16:46.064277", "pergunta": "Qual o status de conservação da jaguatirica?", "latencia_segundos": 0.002, "tamanho_resposta": 69}
-{"timestamp": "2026-11-26T16:17:13.719097", "pergunta": "qual o tamanho do galo de campina?", "latencia_segundos": 0.002, "tamanho_resposta": 79}
-{"timestamp": "2026-11-26T16:17:35.970491", "pergunta": "Qual Pokemon é semelhante ao tamandua bandeira?", "latencia_segundos": 4.37, "tamanho_resposta": 5104}
-{"timestamp": "2026-11-26T16:17:57.460745", "pergunta": "O que o artigo sobre gamificação fala sobre o uso de Pokémon no ensino?", "latencia_segundos": 5.356, "tamanho_resposta": 7560}
-{"timestamp": "2026-11-26T16:18:45.701909", "pergunta": "Segundo a documentação do CETRAS, qual a família do peixe-boi?", "latencia_segundos": 1.712, "tamanho_resposta": 5267}
-{"timestamp": "2026-11-26T16:19:16.734138", "pergunta": "Quais animais da Caatinga têm interesse zoonótico?", "latencia_segundos": 2.58, "tamanho_resposta": 5645}
-{"timestamp": "2026-11-26T16:19:44.357737", "pergunta": "O que é o projeto Pokenátomy?", "latencia_segundos": 6.17, "tamanho_resposta": 6603}
-{"timestamp": "2026-11-26T16:20:06.446955", "pergunta": "Me fale sobre o peixe-boi.", "latencia_segundos": 6.008, "tamanho_resposta": 12626}
-{"timestamp": "2026-11-26T16:20:17.924000", "pergunta": "E o que ele come?", "latencia_segundos": 0.022, "tamanho_resposta": 71}
-{"timestamp": "2026-11-26T16:20:45.449192", "pergunta": "Qual o habitat do tatubola?", "latencia_segundos": 4.168, "tamanho_resposta": 10509}
-{"timestamp": "2026-11-26T16:21:03.591087", "pergunta": "Quero saber sobre a tartaruga de pente", "latencia_segundos": 4.354, "tamanho_resposta": 5041}
-{"timestamp": "2026-11-26T16:21:26.933679", "pergunta": "O Dewgong se alimenta de capim-marinho?", "latencia_segundos": 0.002, "tamanho_resposta": 96}
-{"timestamp": "2026-11-26T16:21:45.991338", "pergunta": "Qual a cor do Pikachu na vida real?", "latencia_segundos": 3.724, "tamanho_resposta": 12459}
-{"timestamp": "2026-11-26T16:22:43.121116", "pergunta": "Quem é o presidente do Brasil?", "latencia_segundos": 6.636, "tamanho_resposta": 8294}
-{"timestamp": "2026-11-26T16:23:35.767307", "pergunta": "Quais mamíferos aparecem no catálogo do CETRAS?\"", "latencia_segundos": 0.085, "tamanho_resposta": 279}
-{"timestamp": "2026-11-26T16:23:45.069960", "pergunta": "\"Quais deles vivem na Caatinga?\"", "latencia_segundos": 0.001, "tamanho_resposta": 257}
-{"timestamp": "2026-11-26T16:23:51.697862", "pergunta": "\"Quais desses vivem na Mata Atlântica?\"", "latencia_segundos": 0.001, "tamanho_resposta": 257}
-{"timestamp": "2026-11-26T16:23:57.762148", "pergunta": "\"Quais desses vivem na Mata Atlântica?\"", "latencia_segundos": 0.001, "tamanho_resposta": 257}
-{"timestamp": "2026-11-26T16:24:05.615014", "pergunta": "\"Qual o habitat e a alimentação da preguiça-comum?\"", "latencia_segundos": 0.002, "tamanho_resposta": 216}
-{"timestamp": "2026-11-26T16:24:23.765692", "pergunta": "ok, muito obrigado jessie até outra hora!", "latencia_segundos": 2.873, "tamanho_resposta": 2932}
+{"timestamp": "2026-11-29T18:30:40.066069", "pergunta": "Qual a alimentação do tatu-bola?", "latencia_segundos": 21.605, "tamanho_resposta": 12201}
+{"timestamp": "2026-11-29T18:30:40.067882", "pergunta": "Qual o status de conservação da jaguatirica?", "latencia_segundos": 0.001, "tamanho_resposta": 69}
+{"timestamp": "2026-11-29T18:30:40.069426", "pergunta": "Qual o tamanho do galo-de-campina?", "latencia_segundos": 0.001, "tamanho_resposta": 79}
+{"timestamp": "2026-11-29T18:30:43.467829", "pergunta": "Qual Pokémon é semelhante ao tamanduá-bandeira?", "latencia_segundos": 3.398, "tamanho_resposta": 4875}
+{"timestamp": "2026-11-29T18:30:43.469303", "pergunta": "O peixe-boi-marinho tem qual expectativa de vida?", "latencia_segundos": 0.001, "tamanho_resposta": 74}
+{"timestamp": "2026-11-29T18:30:43.472517", "pergunta": "Qual é o habitat da tartaruga-de-pente?", "latencia_segundos": 0.001, "tamanho_resposta": 110}
+{"timestamp": "2026-11-29T18:30:43.473785", "pergunta": "Quais são as principais ameaças do gato-maracajá?", "latencia_segundos": 0.001, "tamanho_resposta": 147}
+{"timestamp": "2026-11-29T18:30:43.475119", "pergunta": "Qual a coloração da saíra-pintor?", "latencia_segundos": 0.001, "tamanho_resposta": 165}
+{"timestamp": "2026-11-29T18:30:45.198381", "pergunta": "Qual o peso do tatu-bola?", "latencia_segundos": 1.723, "tamanho_resposta": 9613}
+{"timestamp": "2026-11-29T18:30:49.666552", "pergunta": "Qual Pokémon é semelhante à tartaruga-de-couro?", "latencia_segundos": 4.468, "tamanho_resposta": 4549}
+{"timestamp": "2026-11-29T18:30:52.846789", "pergunta": "Qual a classe do galo-de-campina?", "latencia_segundos": 3.18, "tamanho_resposta": 4605}
+{"timestamp": "2026-11-29T18:30:56.238973", "pergunta": "O limpa-folha-do-nordeste está extinto?", "latencia_segundos": 3.392, "tamanho_resposta": 4571}
+{"timestamp": "2026-11-29T18:31:00.597439", "pergunta": "Qual o tamanho do peixe-boi?", "latencia_segundos": 4.358, "tamanho_resposta": 9621}
+{"timestamp": "2026-11-29T18:31:00.598838", "pergunta": "Quais são as ameaças da tartaruga-de-couro?", "latencia_segundos": 0.001, "tamanho_resposta": 176}
+{"timestamp": "2026-11-29T18:31:00.600189", "pergunta": "Qual a cor da plumagem da saíra-pintor?", "latencia_segundos": 0.001, "tamanho_resposta": 165}
+{"timestamp": "2026-11-29T18:31:00.601480", "pergunta": "Onde vive a jaguatirica?", "latencia_segundos": 0.001, "tamanho_resposta": 103}
+{"timestamp": "2026-11-29T18:31:00.602713", "pergunta": "Qual a expectativa de vida do gato-maracajá?", "latencia_segundos": 0.001, "tamanho_resposta": 82}
+{"timestamp": "2026-11-29T18:31:05.520251", "pergunta": "O que o tatu-bola come?", "latencia_segundos": 4.917, "tamanho_resposta": 12625}
+{"timestamp": "2026-11-29T18:31:05.522872", "pergunta": "Qual o peso da jaguatirica?", "latencia_segundos": 0.002, "tamanho_resposta": 64}
+{"timestamp": "2026-11-29T18:31:05.525338", "pergunta": "Qual a coloração do tamanduá-bandeira?", "latencia_segundos": 0.002, "tamanho_resposta": 114}
+{"timestamp": "2026-11-29T18:31:09.474171", "pergunta": "Qual Pokémon se parece com a jaguatirica?", "latencia_segundos": 3.948, "tamanho_resposta": 4946}
+{"timestamp": "2026-11-29T18:31:09.476892", "pergunta": "Qual a alimentação da tartaruga-de-pente?", "latencia_segundos": 0.002, "tamanho_resposta": 94}
+{"timestamp": "2026-11-29T18:31:14.404441", "pergunta": "Quais são as ameaças do peixe-boi?", "latencia_segundos": 4.927, "tamanho_resposta": 9231}
+{"timestamp": "2026-11-29T18:31:14.407335", "pergunta": "Qual o habitat do galo-de-campina?", "latencia_segundos": 0.002, "tamanho_resposta": 106}
+{"timestamp": "2026-11-29T18:31:18.854134", "pergunta": "O que o artigo sobre gamificação fala sobre o uso de Pokémon no ensino?", "latencia_segundos": 4.446, "tamanho_resposta": 7136}
+{"timestamp": "2026-11-29T18:31:21.359472", "pergunta": "Segundo a documentação do CETRAS, qual a família do peixe-boi?", "latencia_segundos": 2.503, "tamanho_resposta": 5625}
+{"timestamp": "2026-11-29T18:31:24.523740", "pergunta": "Quais animais da Caatinga têm interesse zoonótico?", "latencia_segundos": 3.163, "tamanho_resposta": 5922}
+{"timestamp": "2026-11-29T18:31:30.851211", "pergunta": "O que é o projeto Pokenátomy?", "latencia_segundos": 6.326, "tamanho_resposta": 7339}
+{"timestamp": "2026-11-29T18:31:34.199754", "pergunta": "O que a pesquisa diz sobre a percepção dos moradores em relação à Caatinga?", "latencia_segundos": 3.347, "tamanho_resposta": 6045}
+{"timestamp": "2026-11-29T18:31:34.203101", "pergunta": "Segundo o CETRAS, qual a ordem taxonômica da jaguatirica?", "latencia_segundos": 0.002, "tamanho_resposta": 74}
+{"timestamp": "2026-11-29T18:31:38.150547", "pergunta": "O artigo de biologia fala sobre o uso do Pokémon Go?", "latencia_segundos": 3.946, "tamanho_resposta": 6164}
+{"timestamp": "2026-11-29T18:31:39.787673", "pergunta": "Quais são os biomas registrados para o tatu-bola no CETRAS?", "latencia_segundos": 1.636, "tamanho_resposta": 6050}
+{"timestamp": "2026-11-29T18:31:39.791099", "pergunta": "Qual o tamanho corporal do galo-de-campina registrado no CETRAS?", "latencia_segundos": 0.002, "tamanho_resposta": 80}
+{"timestamp": "2026-11-29T18:31:44.359916", "pergunta": "O que é a aprendizagem significativa de Ausubel citada no artigo?", "latencia_segundos": 4.567, "tamanho_resposta": 6233}
+{"timestamp": "2026-11-29T18:31:46.800970", "pergunta": "O artigo fala sobre a criação de Pokémon baseados em animais reais?", "latencia_segundos": 2.44, "tamanho_resposta": 6325}
+{"timestamp": "2026-11-29T18:31:50.967364", "pergunta": "Quais animais do CETRAS são considerados exóticos em Pernambuco?", "latencia_segundos": 4.163, "tamanho_resposta": 5990}
+{"timestamp": "2026-11-29T18:31:50.969959", "pergunta": "Segundo o CETRAS, qual a família da tartaruga-de-pente?", "latencia_segundos": 0.002, "tamanho_resposta": 83}
+{"timestamp": "2026-11-29T18:31:52.444668", "pergunta": "O artigo menciona o Pokémon Pikachu?", "latencia_segundos": 1.474, "tamanho_resposta": 5404}
+{"timestamp": "2026-11-29T18:31:58.468321", "pergunta": "Quais animais possuem registro de endemismo no CETRAS?", "latencia_segundos": 6.023, "tamanho_resposta": 6713}
+{"timestamp": "2026-11-29T18:32:02.494481", "pergunta": "O que o artigo fala sobre a metodologia de ensino?", "latencia_segundos": 4.02, "tamanho_resposta": 6030}
+{"timestamp": "2026-11-29T18:32:02.497195", "pergunta": "Qual a ordem taxonômica do tamanduá-bandeira no CETRAS?", "latencia_segundos": 0.002, "tamanho_resposta": 80}
+{"timestamp": "2026-11-29T18:32:05.085570", "pergunta": "O artigo cita o livro Pokenátomy de Christopher Stoll?", "latencia_segundos": 2.587, "tamanho_resposta": 4470}
+{"timestamp": "2026-11-29T18:32:05.088602", "pergunta": "Quais são os biomas da jaguatirica?", "latencia_segundos": 0.002, "tamanho_resposta": 103}
+{"timestamp": "2026-11-29T18:32:06.668476", "pergunta": "O CETRAS registra o interesse zoonótico do tatu-bola?", "latencia_segundos": 1.579, "tamanho_resposta": 5158}
+{"timestamp": "2026-11-29T18:32:10.617726", "pergunta": "O artigo fala sobre a importância da conservação da biodiversidade?", "latencia_segundos": 3.947, "tamanho_resposta": 6597}
+{"timestamp": "2026-11-29T18:32:12.219565", "pergunta": "Segundo o CETRAS, qual o tamanho corporal do tatu-bola?", "latencia_segundos": 1.601, "tamanho_resposta": 4759}
+{"timestamp": "2026-11-29T18:32:16.147432", "pergunta": "O que o artigo diz sobre o lúdico no ensino de biologia?", "latencia_segundos": 3.927, "tamanho_resposta": 6363}
+{"timestamp": "2026-11-29T18:32:16.366320", "pergunta": "Quais animais do CETRAS são endêmicos da Mata Atlântica?", "latencia_segundos": 0.173, "tamanho_resposta": 322}
+{"timestamp": "2026-11-29T18:32:21.310300", "pergunta": "Me fale sobre o peixe-boi.", "latencia_segundos": 4.94, "tamanho_resposta": 12212}
+{"timestamp": "2026-11-29T18:32:25.349208", "pergunta": "E o que ele come?", "latencia_segundos": 4.038, "tamanho_resposta": 11544}
+{"timestamp": "2026-11-29T18:32:29.860076", "pergunta": "Qual o habitat do tatubola?", "latencia_segundos": 4.509, "tamanho_resposta": 10627}
+{"timestamp": "2026-11-29T18:32:34.340658", "pergunta": "Quero saber sobre a tartaruga de pente", "latencia_segundos": 4.479, "tamanho_resposta": 5210}
+{"timestamp": "2026-11-29T18:32:40.508855", "pergunta": "Fale do galo de campina.", "latencia_segundos": 6.167, "tamanho_resposta": 5932}
+{"timestamp": "2026-11-29T18:32:44.206533", "pergunta": "E qual o status de conservação dele?", "latencia_segundos": 3.696, "tamanho_resposta": 6159}
+{"timestamp": "2026-11-29T18:32:44.209078", "pergunta": "Qual o tamanho do jaguatirica?", "latencia_segundos": 0.002, "tamanho_resposta": 79}
+{"timestamp": "2026-11-29T18:32:49.707456", "pergunta": "Me fale sobre o gato maracaja.", "latencia_segundos": 5.497, "tamanho_resposta": 5647}
+{"timestamp": "2026-11-29T18:32:54.885691", "pergunta": "E qual Pokémon é parecido com ele?", "latencia_segundos": 5.177, "tamanho_resposta": 10870}
+{"timestamp": "2026-11-29T18:32:54.888378", "pergunta": "Qual a alimentação do tamandua bandeira?", "latencia_segundos": 0.002, "tamanho_resposta": 71}
+{"timestamp": "2026-11-29T18:32:54.890682", "pergunta": "Onde vive a saira pintor?", "latencia_segundos": 0.001, "tamanho_resposta": 122}
+{"timestamp": "2026-11-29T18:32:54.893576", "pergunta": "Qual o peso da tartaruga de couro?", "latencia_segundos": 0.002, "tamanho_resposta": 70}
+{"timestamp": "2026-11-29T18:33:01.031899", "pergunta": "Me fale sobre o tatu bola.", "latencia_segundos": 6.137, "tamanho_resposta": 8296}
+{"timestamp": "2026-11-29T18:33:06.252454", "pergunta": "E quais são as ameaças dele?", "latencia_segundos": 5.22, "tamanho_resposta": 12495}
+{"timestamp": "2026-11-29T18:33:06.254012", "pergunta": "Qual o habitat da tartaruga de pente?", "latencia_segundos": 0.001, "tamanho_resposta": 110}
+{"timestamp": "2026-11-29T18:33:12.461274", "pergunta": "Fale da jaguatirica.", "latencia_segundos": 6.207, "tamanho_resposta": 5813}
+{"timestamp": "2026-11-29T18:33:17.283884", "pergunta": "E qual o Pokémon semelhante a ela?", "latencia_segundos": 4.822, "tamanho_resposta": 12888}
+{"timestamp": "2026-11-29T18:33:21.762213", "pergunta": "Qual o tamanho do peixe boi?", "latencia_segundos": 4.477, "tamanho_resposta": 7951}
+{"timestamp": "2026-11-29T18:33:21.763567", "pergunta": "Onde vive o tamandua bandeira?", "latencia_segundos": 0.001, "tamanho_resposta": 120}
+{"timestamp": "2026-11-29T18:33:21.764921", "pergunta": "Qual o status de conservação da saira pintor?", "latencia_segundos": 0.001, "tamanho_resposta": 101}
+{"timestamp": "2026-11-29T18:33:26.462644", "pergunta": "Me fale do limpa folha do nordeste.", "latencia_segundos": 4.697, "tamanho_resposta": 5093}
+{"timestamp": "2026-11-29T18:33:31.033735", "pergunta": "E qual o motivo da extinção dele?", "latencia_segundos": 4.57, "tamanho_resposta": 13048}
+{"timestamp": "2026-11-29T18:33:31.035157", "pergunta": "Qual o peso do galo de campina?", "latencia_segundos": 0.001, "tamanho_resposta": 76}
+{"timestamp": "2026-11-29T18:33:31.036460", "pergunta": "Quais as ameaças da jaguatirica?", "latencia_segundos": 0.001, "tamanho_resposta": 113}
+{"timestamp": "2026-11-29T18:33:31.037790", "pergunta": "O Dewgong se alimenta de capim-marinho?", "latencia_segundos": 0.001, "tamanho_resposta": 96}
+{"timestamp": "2026-11-29T18:33:34.247471", "pergunta": "Qual a cor do Pikachu na vida real?", "latencia_segundos": 3.209, "tamanho_resposta": 12348}
+{"timestamp": "2026-11-29T18:33:36.248686", "pergunta": "Quem é o presidente do Brasil?", "latencia_segundos": 2.0, "tamanho_resposta": 7308}
+{"timestamp": "2026-11-29T18:33:41.322972", "pergunta": "O tatu-bola voa?", "latencia_segundos": 5.074, "tamanho_resposta": 7187}
+{"timestamp": "2026-11-29T18:33:44.023321", "pergunta": "O Heatmor é um animal real da Caatinga?", "latencia_segundos": 2.699, "tamanho_resposta": 4534}
+{"timestamp": "2026-11-29T18:33:47.809475", "pergunta": "Qual a população de Recife?", "latencia_segundos": 3.785, "tamanho_resposta": 6853}
+{"timestamp": "2026-11-29T18:33:50.978833", "pergunta": "O peixe-boi bota ovos?", "latencia_segundos": 3.169, "tamanho_resposta": 11388}
+{"timestamp": "2026-11-29T18:33:53.418956", "pergunta": "O Sandshrew vive na Mata Atlântica?", "latencia_segundos": 2.44, "tamanho_resposta": 4080}
+{"timestamp": "2026-11-29T18:33:57.010126", "pergunta": "Como fazer um bolo de chocolate?", "latencia_segundos": 3.591, "tamanho_resposta": 4311}
+{"timestamp": "2026-11-29T18:33:59.662020", "pergunta": "O limpa-folha-do-nordeste ainda existe na natureza?", "latencia_segundos": 2.651, "tamanho_resposta": 4276}
+{"timestamp": "2026-11-29T18:34:01.937015", "pergunta": "Qual o nome do criador do Pokémon?", "latencia_segundos": 2.274, "tamanho_resposta": 6639}
+{"timestamp": "2026-11-29T18:34:05.416701", "pergunta": "A jaguatirica é um réptil?", "latencia_segundos": 3.479, "tamanho_resposta": 4691}
+{"timestamp": "2026-11-29T18:34:06.975293", "pergunta": "O Pikachu é um animal mamífero real?", "latencia_segundos": 1.558, "tamanho_resposta": 3312}
+{"timestamp": "2026-11-29T18:34:07.878324", "pergunta": "Qual a capital da França?", "latencia_segundos": 0.902, "tamanho_resposta": 3438}
+{"timestamp": "2026-11-29T18:34:11.318442", "pergunta": "O peixe-boi tem escamas?", "latencia_segundos": 3.439, "tamanho_resposta": 10118}
+{"timestamp": "2026-11-29T18:34:14.701515", "pergunta": "O Charmander é um lagarto da Caatinga?", "latencia_segundos": 3.382, "tamanho_resposta": 5534}
+{"timestamp": "2026-11-29T18:34:15.928408", "pergunta": "Quantos planetas existem no sistema solar?", "latencia_segundos": 1.226, "tamanho_resposta": 3953}
+{"timestamp": "2026-11-29T18:34:19.493694", "pergunta": "O galo-de-campina canta?", "latencia_segundos": 3.565, "tamanho_resposta": 4727}
+{"timestamp": "2026-11-29T18:34:23.411353", "pergunta": "O tamanduá-bandeira é um Pokémon?", "latencia_segundos": 3.917, "tamanho_resposta": 4991}
+{"timestamp": "2026-11-29T18:34:25.899718", "pergunta": "O Bulbasaur é uma planta real?", "latencia_segundos": 2.488, "tamanho_resposta": 5488}
+{"timestamp": "2026-11-29T18:34:28.337111", "pergunta": "Qual a temperatura do sol?", "latencia_segundos": 2.366, "tamanho_resposta": 4072}
+{"timestamp": "2026-11-29T18:34:29.358546", "pergunta": "A tartaruga-de-couro vive em água doce?", "latencia_segundos": 1.021, "tamanho_resposta": 3013}
+{"timestamp": "2026-11-29T18:34:32.753528", "pergunta": "O gato-maracajá é um animal doméstico?", "latencia_segundos": 3.394, "tamanho_resposta": 4857}
+{"timestamp": "2026-11-29T18:34:36.759517", "pergunta": "O Squirtle é uma tartaruga marinha real?", "latencia_segundos": 4.005, "tamanho_resposta": 12514}
+{"timestamp": "2026-11-29T18:34:36.760079", "pergunta": "Bom dia!", "latencia_segundos": 0.0, "tamanho_resposta": 123}
+{"timestamp": "2026-11-29T18:34:36.760418", "pergunta": "Olá, Jessie!", "latencia_segundos": 0.0, "tamanho_resposta": 144}
+{"timestamp": "2026-11-29T18:34:36.760753", "pergunta": "Boa noite, tudo bem?", "latencia_segundos": 0.0, "tamanho_resposta": 144}
+{"timestamp": "2026-11-29T18:34:36.761051", "pergunta": "Obrigado pela ajuda!", "latencia_segundos": 0.0, "tamanho_resposta": 100}
+{"timestamp": "2026-11-29T18:34:36.761362", "pergunta": "Muito obrigado!", "latencia_segundos": 0.0, "tamanho_resposta": 115}
+{"timestamp": "2026-11-29T18:34:36.761650", "pergunta": "Tchau!", "latencia_segundos": 0.0, "tamanho_resposta": 83}
+{"timestamp": "2026-11-29T18:34:36.761943", "pergunta": "Até logo.", "latencia_segundos": 0.0, "tamanho_resposta": 95}
+{"timestamp": "2026-11-29T18:34:36.762230", "pergunta": "Oi, quem é você?", "latencia_segundos": 0.0, "tamanho_resposta": 140}
+{"timestamp": "2026-11-29T18:34:41.715982", "pergunta": "Você é a Jessie da Equipe Rocket?", "latencia_segundos": 4.953, "tamanho_resposta": 8176}
+{"timestamp": "2026-11-29T18:34:45.365022", "pergunta": "O que você faz?", "latencia_segundos": 3.648, "tamanho_resposta": 3521}
+{"timestamp": "2026-11-29T18:34:48.465370", "pergunta": "Me ajude, por favor.", "latencia_segundos": 3.1, "tamanho_resposta": 3604}
+{"timestamp": "2026-11-29T18:34:48.466027", "pergunta": "Valeu!", "latencia_segundos": 0.0, "tamanho_resposta": 98}
+{"timestamp": "2026-11-29T18:34:48.466415", "pergunta": "Boa tarde, Jessie.", "latencia_segundos": 0.0, "tamanho_resposta": 144}
+{"timestamp": "2026-11-29T18:34:48.466782", "pergunta": "Oi, tudo bem?", "latencia_segundos": 0.0, "tamanho_resposta": 144}
+{"timestamp": "2026-11-29T18:34:48.467138", "pergunta": "Agradeço a ajuda.", "latencia_segundos": 0.0, "tamanho_resposta": 98}
+{"timestamp": "2026-11-29T18:34:48.467491", "pergunta": "Tchau, até a próxima.", "latencia_segundos": 0.0, "tamanho_resposta": 83}
+{"timestamp": "2026-11-29T18:34:51.696991", "pergunta": "Você é um robô?", "latencia_segundos": 3.229, "tamanho_resposta": 4141}
+{"timestamp": "2026-11-29T18:34:54.152473", "pergunta": "Qual o seu nome?", "latencia_segundos": 2.455, "tamanho_resposta": 4050}
+{"timestamp": "2026-11-29T18:34:59.008519", "pergunta": "Como você está?", "latencia_segundos": 4.855, "tamanho_resposta": 3722}
+{"timestamp": "2026-11-29T18:35:02.863486", "pergunta": "Foi ótimo falar com você.", "latencia_segundos": 3.854, "tamanho_resposta": 4963}
+{"timestamp": "2026-11-29T18:35:02.864126", "pergunta": "Oi, Jessie, bom dia!", "latencia_segundos": 0.0, "tamanho_resposta": 140}
+{"timestamp": "2026-11-29T18:35:02.864579", "pergunta": "Obrigado pela informação.", "latencia_segundos": 0.0, "tamanho_resposta": 100}
+{"timestamp": "2026-11-29T18:35:02.864919", "pergunta": "Até mais!", "latencia_segundos": 0.0, "tamanho_resposta": 83}
+{"timestamp": "2026-11-29T18:35:07.418624", "pergunta": "Você é muito inteligente.", "latencia_segundos": 4.553, "tamanho_resposta": 5234}
